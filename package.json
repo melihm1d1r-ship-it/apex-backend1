@@ -1,0 +1,13 @@
+{
+  "name": "apex-cleaner-license-server",
+  "version": "1.0.0",
+  "description": "Apex Cleaner - lisans anahtari sunucusu (bagimliliksiz, sadece Node.js ile calisir)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=16"
+  }
+}
